@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jennyc12.github.io/bussin-site/sitemap.xml
